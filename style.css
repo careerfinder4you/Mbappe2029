@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f5f0;
+  color: #111;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* ── Header ── */
+header {
+  margin-bottom: 60px;
+}
+
+.tag {
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #999;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 5vw, 3rem);
+  font-weight: 700;
+  color: #111;
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.7;
+}
+
+.subtitle strong {
+  color: #111;
+}
+
+/* ── Countdown ── */
+.countdown-section {
+  margin-bottom: 60px;
+}
+
+.countdown {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.box {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  padding: 24px 20px 18px;
+  min-width: 88px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  transition: transform 0.1s ease;
+}
+
+.box:hover {
+  transform: translateY(-2px);
+}
+
+.box span {
+  display: block;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #111;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.box label {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #aaa;
+  margin-top: 8px;
+}
+
+.divider {
+  font-size: 2rem;
+  font-weight: 300;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+/* ── Cost Section ── */
+.cost-section {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 20px;
+  padding: 36px 60px;
+  margin-bottom: 60px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  min-width: 280px;
+}
+
+.cost-label {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #aaa;
+  margin-bottom: 12px;
+}
+
+.cost-main {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #111;
+  margin-bottom: 8px;
+  font-variant-numeric: tabular-nums;
+}
+
+.cost-alts {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.cost-alts .dot {
+  margin: 0 8px;
+}
+
+.cost-note {
+  font-size: 11px;
+  color: #bbb;
+  margin-top: 6px;
+}
+
+/* ── Footer ── */
+footer {
+  color: #bbb;
+  font-size: 13px;
+}
+
+footer a {
+  color: #888;
+  text-decoration: none;
+  border-bottom: 1px solid #ddd;
+}
+
+footer a:hover {
+  color: #333;
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .box {
+    min-width: 68px;
+    padding: 18px 12px 14px;
+  }
+
+  .box span {
+    font-size: 2rem;
+  }
+
+  .divider {
+    font-size: 1.4rem;
+  }
+
+  .cost-section {
+    padding: 28px 30px;
+  }
+
+  .cost-main {
+    font-size: 2rem;
+  }
+}
